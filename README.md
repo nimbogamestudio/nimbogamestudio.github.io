@@ -37,4 +37,4 @@ This repository hosts the Nimbo website through GitHub Pages:
 
 Questions, support or business: **nimbo.gamestudio@gmail.com**
 
-Machado, MG, Brazil
+Nimbo Game Studio · Machado, MG, Brazil
